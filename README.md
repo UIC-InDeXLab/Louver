@@ -6,6 +6,12 @@
   Louver: A Halfspace Range-Searching Index for KV Cache
 </h1>
 
+<p align="center">
+  <a href="https://uic-indexlab.github.io/Louver-page/"><b>Project page</b></a> ·
+  <a href="https://arxiv.org/abs/2605.06763">Paper</a> ·
+  NeurIPS 2026
+</p>
+
 Louver is a KV cache sparse attention system that reduces token selection to halfspace range searching, giving a provable zero-false-negative guarantee. It supports GPU-only, CPU-only, and CPU-offloaded KV caches with custom fused kernels for both.
 
 ## Installation
